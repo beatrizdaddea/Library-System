@@ -19,7 +19,7 @@ Aqui está o trecho formatado para você adicionar ao seu README:
 
 1. **Clone o repositório**:
    ```bash
-   git clone https://github.com/seu-usuario/library-system.git
+   git clone [https://github.com/seu-usuario/library-system.git](https://github.com/beatrizdaddea/Library-System.git)
    cd library-system
    ```
 
